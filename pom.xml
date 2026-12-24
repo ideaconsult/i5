@@ -45,10 +45,18 @@
         <maven.compiler.target>${sourceVersion}</maven.compiler.target>	    
   </properties>
 	<scm>
-		<connection>scm:git:git://github.com/ideaconsult/i5.git</connection>
-		<developerConnection>scm:git:git@github.com:ideaconsult/i5.git</developerConnection>
-		<url>https://github.com/ideaconsult/i5.git</url>
+		<connection>scm:git:https://github.com/ideaconsult/i5.git</connection>
+		<developerConnection>scm:git:ssh://git@github.com/ideaconsult/i5.git</developerConnection>
+		<url>https://github.com/ideaconsult/i5</url>
 	</scm>
+	<issueManagement>
+		<system>GitHub</system>
+		<url>https://github.com/ideaconsult/i5/issues</url>
+	</issueManagement>
+	<ciManagement>
+		<system>GitHub Actions</system>
+		<url>https://github.com/ideaconsult/i5/actions</url>
+	</ciManagement>
 	<repositories>
 		<repository>
 			<id>central</id>
